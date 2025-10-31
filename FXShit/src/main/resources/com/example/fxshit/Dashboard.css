@@ -1,0 +1,51 @@
+@font-face {
+    font-family: 'Helvetica';
+    src: url('com/example/fxshit/font/Helvetica.ttf');
+}
+
+
+.label {
+    -fx-font-family: 'Helvetica';
+}
+
+.text-field {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #000000;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-padding: 5;
+}
+
+/* Style for the pagination container */
+.pagination {
+    -fx-background-color: transparent;
+}
+
+/* Remove default padding and shape from control buttons */
+.pagination .control-box > * {
+    -fx-padding: 0;
+    -fx-shape: null;
+}
+
+/* Style for the pagination control (dots) */
+.pagination .control-box > .pagination-control {
+    -fx-shape: "M 0,0 m -5,0 a 5,5 0 1,0 10,0 a 5,5 0 1,0 -10,0"; /* Circle shape */
+    -fx-background-color: gray; /* Default color for dots */
+    -fx-background-radius: 50%; /* Makes it circular */
+    -fx-min-width: 15px;  /* Adjust size */
+    -fx-min-height: 15px; /* Adjust size */
+    -fx-max-width: 15px;  /* Adjust size */
+    -fx-max-height: 15px; /* Adjust size */
+}
+
+/* Add hover effect for pagination controls */
+.pagination .control-box .pagination-control:hover {
+    -fx-background-color: darkgray; /* Hover color */
+}
+
+
+#currentBalance {
+    -fx-font-size: 30px;
+}
+

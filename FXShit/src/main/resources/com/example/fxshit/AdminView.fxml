@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="498.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fxshit.AdminController">
+   <children>
+      <StackPane fx:id="adminStackPane" layoutX="198.0" prefHeight="498.0" prefWidth="804.0" visible="false">
+         <children>
+            <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: FFFA00;">
+               <children>
+                  <Label layoutX="656.0" layoutY="14.0" text="ADMINS">
+                     <font>
+                        <Font name="System Bold" size="26.0" />
+                     </font>
+                  </Label>
+                  <TableView fx:id="adminTable" fixedCellSize="0.0" layoutX="14.0" layoutY="52.0" prefHeight="404.0" prefWidth="760.0" style="-fx-font-size: 10px;" styleClass="-fx-font-size: 12px;">
+                     <columns>
+                         <TableColumn fx:id="numIdColumn3" text="Num ID" />
+                         <TableColumn fx:id="adminNameColumn3" text="Admin Name" />
+                         <TableColumn fx:id="adminIdColumn3" text="Admin ID" />
+                         <TableColumn fx:id="adminEmailColumn3" text="Admin Email" />
+                         <TableColumn fx:id="adminContactColumn3" text="Admin Contact" />
+                         <TableColumn fx:id="adminCreatedAtColumn3" text="Created At" />
+                         <TableColumn fx:id="statusColumn3" text="Status" />
+                     </columns>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+                  <Button layoutX="657.0" layoutY="461.0" mnemonicParsing="false" onAction="#handleDisplayAdmin" prefHeight="25.0" prefWidth="117.0" text="Display" />
+               </children></Pane>
+         </children></StackPane>
+      <StackPane fx:id="studentStackPane" layoutX="197.0" prefHeight="498.0" prefWidth="804.0" visible="true">
+         <children>
+            <Pane prefHeight="498.0" prefWidth="786.0" style="-fx-background-color: FFFa00;">
+               <children>
+                  <TableView fx:id="userTable" fixedCellSize="0.0" layoutX="14.0" layoutY="56.0" prefHeight="389.0" prefWidth="760.0" style="-fx-font-size: 12px;" styleClass="-fx-font-size: 12px;">
+                    <columns>
+                        <TableColumn fx:id="idColumn4" text="ID" />
+                        <TableColumn fx:id="studentIdColumn4" text="Student ID" />
+                        <TableColumn fx:id="fullNameColumn4" text="Full Name" />
+                        <TableColumn fx:id="emailColumn4" text="Email" />
+                        <TableColumn fx:id="mobileNumberColumn4" text="Mobile Number" />
+                        <TableColumn fx:id="createdAtColumn4" text="Created At" />
+                        <TableColumn fx:id="balanceColumn4" text="Balance" />
+                    </columns>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+                  <Label layoutX="690.0" layoutY="14.0" text="USERS">
+                     <font>
+                        <Font name="System Bold" size="26.0" />
+                     </font>
+                  </Label>
+                  <Button layoutX="624.0" layoutY="459.0" mnemonicParsing="false" onAction="#handleDisplayUsers" prefHeight="25.0" prefWidth="106.0" text="Display" />
+               </children></Pane>
+         </children></StackPane>
+      <StackPane fx:id="transactionStackPane" layoutX="198.0" prefHeight="498.0" prefWidth="804.0" visible="false">
+         <children>
+            <Pane prefHeight="498.0" prefWidth="803.0" style="-fx-background-color: FFFA00;">
+               <children>
+                  <Label layoutX="488.0" layoutY="14.0" text="TRANSACTION HISTORY">
+                     <font>
+                        <Font name="System Bold" size="26.0" />
+                     </font>
+                  </Label>
+                  <TabPane layoutX="14.0" layoutY="82.0" prefHeight="404.0" prefWidth="780.0" tabClosingPolicy="UNAVAILABLE">
+                    <tabs>
+                      <Tab text="Top Up">
+                        <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="369.0" prefWidth="780.0" style="-fx-background-color: white;">
+                                 <children>
+                                    <TableView fx:id="topUpTable" fixedCellSize="0.0" prefHeight="335.0" prefWidth="780.0" style="-fx-font-size: 10px;">
+                                       <columns>
+                                          <TableColumn fx:id="transactionIdColumn" prefWidth="81.60002136230469" text="Transaction ID" />
+                                          <TableColumn fx:id="referenceNumberColumn" prefWidth="115.99993896484375" text="Reference Number" />
+                                          <TableColumn fx:id="transactionDateColumn" prefWidth="88.79998779296875" text="Transaction Date" />
+                                          <TableColumn fx:id="amountColumn" prefWidth="73.5999755859375" text="Amount" />
+                                          <TableColumn fx:id="serviceTypeColumn" prefWidth="96.0" text="Service Type" />
+                                          <TableColumn fx:id="bankNameColumn" prefWidth="95.2000732421875" text="Bank Name" />
+                                          <TableColumn fx:id="userIdColumn" prefWidth="81.60009765625" text="Recipient ID" />
+                                          <TableColumn fx:id="fullNameColumn" prefWidth="155.199951171875" text="Recipient Name" />
+                                       </columns>
+                                       <columnResizePolicy>
+                                          <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                       </columnResizePolicy>
+                                    </TableView>
+                                    <Button fx:id="displayTopUpBtn" layoutX="616.0" layoutY="340.0" mnemonicParsing="false" onAction="#handleDisplayTopUp" prefHeight="25.0" prefWidth="154.0" text="Display" />
+                                 </children>
+                              </AnchorPane>
+                        </content>
+                      </Tab>
+                      <Tab text="Payment">
+                        <content>
+                          <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: white;">
+                                 <children>
+                                    <TableView fx:id="paymentTable" fixedCellSize="0.0" prefHeight="337.0" prefWidth="780.0" style="-fx-font-size: 10px;">
+                                      <columns>
+                                          <TableColumn fx:id="transactionIdColumn1" prefWidth="72.80003356933594" text="Transaction ID" />
+                                          <TableColumn fx:id="referenceNumberColumn1" prefWidth="100.0" text="Reference Number" />
+                                          <TableColumn fx:id="transactionDateColumn1" prefWidth="92.0" text="Transaction Date" />
+                                          <TableColumn fx:id="amountColumn1" prefWidth="77.5999755859375" text="Amount" />
+                                          <TableColumn fx:id="serviceTypeColumn1" text="Service Type" />
+                                          <TableColumn fx:id="recipientNameColumn1" text="Recipient Name" />
+                                          <TableColumn fx:id="recipientNumberColumn1" prefWidth="104.0" text="Recipient Number" />
+                                          <TableColumn fx:id="userIdColumn1" prefWidth="55.199951171875" text="User ID" />
+                                          <TableColumn fx:id="fullNameColumn1" prefWidth="96.0001220703125" text="Full Name" />
+                                      </columns>
+                                       <columnResizePolicy>
+                                          <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                       </columnResizePolicy>
+                                    </TableView>
+                                    <Button layoutX="635.0" layoutY="338.0" mnemonicParsing="false" onAction="#handleDisplayPayment" prefHeight="26.0" prefWidth="130.0" text="Display" />
+                                 </children></AnchorPane>
+                        </content>
+                      </Tab>
+                        <Tab text="Transfer">
+                          <content>
+                            <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: white;">
+                                 <children>
+                                    <TableView fx:id="transferTable" prefHeight="334.0" prefWidth="780.0" style="-fx-font-size: 10px;">
+                                      <columns>
+                                          <TableColumn fx:id="transactionIdColumn2" prefWidth="78.40000915527344" text="Transaction ID" />
+                                          <TableColumn fx:id="referenceNumberColumn2" prefWidth="101.5999755859375" text="Reference Number" />
+                                          <TableColumn fx:id="transactionDateColumn2" prefWidth="88.0" text="Transaction Date" />
+                                          <TableColumn fx:id="amountColumn2" prefWidth="67.20001220703125" text="Amount" />
+                                          <TableColumn fx:id="serviceTypeColumn2" prefWidth="82.4000244140625" text="Service Type" />
+                                          <TableColumn fx:id="recipientNameColumn2" prefWidth="113.5999755859375" text="Recipient Name" />
+                                          <TableColumn fx:id="recipientNumberColumn2" prefWidth="88.7999267578125" text="Recipient Number" />
+                                          <TableColumn fx:id="userIdColumn2" prefWidth="57.5999755859375" text="User ID" />
+                                          <TableColumn fx:id="fullNameColumn2" prefWidth="96.800048828125" text="Full Name" />
+                                      </columns>
+                                       <columnResizePolicy>
+                                          <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                       </columnResizePolicy>
+                                    </TableView>
+                                    <Button layoutX="631.0" layoutY="335.0" mnemonicParsing="false" onAction="#handleDisplayTransfer" prefHeight="26.0" prefWidth="127.0" text="Display" />
+                                 </children></AnchorPane>
+                          </content>
+                        </Tab>
+                    </tabs>
+                  </TabPane>
+               </children>
+            </Pane>
+         </children></StackPane>
+      <AnchorPane prefHeight="498.0" prefWidth="197.0" style="-fx-background-color: dd1822;">
+         <children>
+            <Label layoutX="74.0" layoutY="20.0" text="UM WALLET" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <ImageView fx:id="umlogo" fitHeight="65.0" fitWidth="72.0" layoutX="6.0" layoutY="3.0" preserveRatio="true">
+               <image>
+                  <Image url="@image/um_logos.png" />
+               </image>
+            </ImageView>
+            <Label layoutX="81.0" layoutY="130.0" onMouseClicked="#handleUsersLabelClick" text="Users" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="71.0" layoutY="190.0" onMouseClicked="#handleAdminsLabelClick" text="Admins" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="47.0" layoutY="249.0" onMouseClicked="#handleTransactionsLabelClick" text="Transactions" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="69.0" layoutY="308.0" onMouseClicked="#handleLogOutLabelClick" text="Log Out" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+      <Label layoutX="214.0" layoutY="14.0" text="Admin: ">
+         <font>
+            <Font name="System Bold Italic" size="22.0" />
+         </font>
+      </Label>
+      <Label layoutX="295.0" layoutY="14.0" text="(Admin Name)">
+         <font>
+            <Font name="System Bold Italic" size="22.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

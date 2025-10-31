@@ -1,0 +1,4 @@
+.table-column-header .label {
+    -fx-wrap-text: true;  /* Enable text wrapping */
+    -fx-text-alignment: center;  /* Center-align the text */
+}

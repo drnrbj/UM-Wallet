@@ -1,0 +1,1270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    Copyright (c) 2017, Gluon and/or its affiliates.
+    All rights reserved. Use is subject to license terms.
+
+    This file is available and licensed under the following license:
+
+    Redistribution and use in source and binary forms, with or without
+    modification, are permitted provided that the following conditions
+    are met:
+
+   - Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+   - Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in
+     the documentation and/or other materials provided with the distribution.
+   - Neither the name of Oracle Corporation and Gluon nor the names of its
+     contributors may be used to endorse or promote products derived
+     from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+  "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+  LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+  A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+  OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+  SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+  LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+  DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+  THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+-->
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.scene.PerspectiveCamera?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Pagination?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="686.0" prefWidth="387.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.fxshit.MainController">
+      <children>
+         <AnchorPane fx:id="mainerPane" layoutY="66.0" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: white;" visible="true">
+            <children>
+               <StackPane fx:id="topUpStackPane" prefHeight="555.0" prefWidth="387.0" visible="false">
+                  <children>
+                  <Pane fx:id="topUpConfirm" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding2211" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="23.0" layoutY="69.0" prefHeight="372.0" prefWidth="342.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <Label fx:id="recipien1" layoutX="13.0" layoutY="16.0" prefHeight="26.0" prefWidth="131.0" text="Send via" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="logoLabel311" layoutX="108.0" layoutY="14.0" prefHeight="30.0" prefWidth="119.0" text="UM Wallet">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient12131" layoutX="3.0" layoutY="45.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient11141" layoutX="14.0" layoutY="80.0" prefHeight="26.0" prefWidth="131.0" text="Bank:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient111151" layoutX="13.0" layoutY="177.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1111161" layoutX="14.0" layoutY="268.0" prefHeight="26.0" prefWidth="131.0" text="Amount of:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient11111171" layoutX="14.0" layoutY="328.0" prefHeight="26.0" prefWidth="131.0" text="Date:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient121181" layoutX="3.0" layoutY="119.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1211511" layoutX="2.0" layoutY="235.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient12114111" layoutX="2.0" layoutY="296.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="banksAmount" layoutX="108.0" layoutY="266.0" prefHeight="30.0" prefWidth="216.0" text="(Amount)">
+                                 <font>
+                                    <Font size="14.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="banksDate" layoutX="108.0" layoutY="326.0" prefHeight="30.0" prefWidth="228.0" text="(Date)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="bankReceiver1" layoutX="108.0" layoutY="145.0" prefHeight="30.0" prefWidth="228.0" text="(Recipient Name)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="bankReceiver2" layoutX="108.0" layoutY="175.0" prefHeight="30.0" prefWidth="228.0" text="(Recipient Number)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="bankReceiver3" layoutX="108.0" layoutY="205.0" prefHeight="30.0" prefWidth="228.0" text="(Recipient Email)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="banksName" layoutX="108.0" layoutY="78.0" prefHeight="30.0" prefWidth="150.0" text="(Bank Name)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Label fx:id="logoLabel7" layoutX="72.0" layoutY="21.0" prefHeight="35.0" prefWidth="262.0" text="Payment Confirmation">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <Button fx:id="confirmTopsUp1" layoutX="55.0" layoutY="456.0" mnemonicParsing="false" onAction="#setTopUpBtn" prefHeight="45.0" prefWidth="277.0" style="-fx-background-color: dd1822; -fx-background-radius: 40;" text="CONFIRM" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font>
+                        </Button>
+                        <ImageView fx:id="back4" fitHeight="43.0" fitWidth="41.0" layoutX="23.0" layoutY="18.0" onMouseClicked="#backtoTopUp" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/backk.png" />
+                           </image>
+                        </ImageView>
+                     </children></Pane>
+                     <Pane fx:id="localBanks" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                        <children>
+                        <ImageView fx:id="psbuilding22" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                           <Label fx:id="logoLabel5" layoutX="112.0" layoutY="33.0" prefHeight="35.0" prefWidth="164.0" text="LOCAL BANKS">
+                              <font>
+                                 <Font name="System Bold" size="24.0" />
+                              </font>
+                           </Label>
+                           <Button fx:id="bdoBtn" alignment="BASELINE_LEFT" layoutX="18.0" layoutY="97.0" mnemonicParsing="false" onAction="#handleBankSelection" prefHeight="58.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 20;" text="          BDO">
+                              <font>
+                                 <Font size="25.0" />
+                              </font>
+                           </Button>
+                           <Button fx:id="bpiBtn" alignment="BASELINE_LEFT" layoutX="18.0" layoutY="176.0" mnemonicParsing="false" onAction="#handleBankSelection" prefHeight="58.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 20;" text="          BPI">
+                              <font>
+                                 <Font size="25.0" />
+                              </font>
+                           </Button>
+                           <Button fx:id="chinaBtn" alignment="BASELINE_LEFT" layoutX="18.0" layoutY="253.0" mnemonicParsing="false" onAction="#handleBankSelection" prefHeight="58.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 20;" text="          China Bank">
+                              <font>
+                                 <Font size="25.0" />
+                              </font>
+                           </Button>
+                           <Button fx:id="metroBtn" alignment="BASELINE_LEFT" layoutX="18.0" layoutY="331.0" mnemonicParsing="false" onAction="#handleBankSelection" prefHeight="58.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 20;" text="          Metrobank">
+                              <font>
+                                 <Font size="25.0" />
+                              </font>
+                           </Button>
+                           <Button fx:id="unionBtn" alignment="BASELINE_LEFT" layoutX="18.0" layoutY="407.0" mnemonicParsing="false" onAction="#handleBankSelection" prefHeight="58.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 20;" text="          UnionBank">
+                              <font>
+                                 <Font size="25.0" />
+                              </font>
+                           </Button>
+                           <ImageView fx:id="bdo" fitHeight="31.0" fitWidth="60.0" layoutX="28.0" layoutY="110.0">
+                              <image>
+                                 <Image url="@image/bdo.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="bpi" fitHeight="25.0" fitWidth="50.0" layoutX="33.0" layoutY="193.0">
+                              <image>
+                                 <Image url="@image/bpi.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="china" fitHeight="41.0" fitWidth="50.0" layoutX="33.0" layoutY="262.0">
+                              <image>
+                                 <Image url="@image/chinabank.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="metrobank" fitHeight="58.0" fitWidth="50.0" layoutX="33.0" layoutY="331.0">
+                              <image>
+                                 <Image url="@image/metrobank.jpg" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="union" fitHeight="48.0" fitWidth="50.0" layoutX="33.0" layoutY="412.0">
+                              <image>
+                                 <Image url="@image/unionbank.png" />
+                              </image>
+                           </ImageView>
+                        </children>
+                     </Pane>
+                     <Pane fx:id="topUp" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: white;" visible="false">
+                        <children>
+                        <ImageView fx:id="psbuilding221" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="28.0" layoutY="122.0" prefHeight="202.0" prefWidth="331.0" style="-fx-background-color: white; -fx-background-radius: 15;" />
+                           <TextField fx:id="amountField" alignment="CENTER" layoutX="43.0" layoutY="220.0" prefHeight="48.0" prefWidth="295.0" style="-fx-border-color: transparent transparent #000000 transparent; -fx-background-color: transparent;">
+                           <font>
+                              <Font size="21.0" />
+                           </font></TextField>
+                           <Button fx:id="topUpBtn" layoutX="208.0" layoutY="337.0" mnemonicParsing="false" onAction="#confirmsTopUp" prefHeight="45.0" prefWidth="150.0" style="-fx-background-radius: 10; -fx-background-color: #dd1822;" text="Proceed" textFill="WHITE">
+                              <font>
+                                 <Font name="System Bold" size="21.0" />
+                              </font>
+                           </Button>
+                           <ImageView fx:id="bdo1" fitHeight="68.0" fitWidth="119.0" layoutX="131.0" layoutY="168.0" preserveRatio="true" visible="false">
+                              <image>
+                                 <Image url="@image/bdo.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="bpi2" fitHeight="68.0" fitWidth="119.0" layoutX="131.0" layoutY="168.0" preserveRatio="true" visible="false">
+                              <image>
+                                 <Image url="@image/bpi.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="china1" fitHeight="48.0" fitWidth="248.0" layoutX="66.0" layoutY="183.0" preserveRatio="true" visible="false">
+                              <image>
+                                 <Image url="@image/Chinabank-Logo.jpg" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="metro1" fitHeight="110.0" fitWidth="295.0" layoutX="46.0" layoutY="137.0" preserveRatio="true" visible="false">
+                              <image>
+                                 <Image url="@image/metrobank-logo.png" />
+                              </image>
+                           </ImageView>
+                           <ImageView fx:id="union1" fitHeight="98.0" fitWidth="305.0" layoutX="38.0" layoutY="130.0" preserveRatio="true" visible="true">
+                              <image>
+                                 <Image url="@image/unionfull.png" />
+                              </image>
+                           </ImageView>
+                        <ImageView fx:id="back3" fitHeight="43.0" fitWidth="41.0" layoutX="20.0" layoutY="14.0" onMouseClicked="#backtoLocalBanks" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/backk.png" />
+                           </image>
+                        </ImageView>
+                           <Label fx:id="label99" alignment="CENTER" layoutX="97.0" layoutY="264.0" prefHeight="45.0" prefWidth="186.0" text="Enter Amount">
+                              <font>
+                                 <Font size="24.0" />
+                              </font>
+                           </Label>
+                        <Label fx:id="label991" alignment="CENTER" layoutX="84.0" layoutY="12.0" prefHeight="45.0" prefWidth="219.0" text="PAYMENT DETAILS">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        </children>
+                     </Pane>
+                     <Pane fx:id="finishTopUp" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="true">
+                        <children>
+                           <ImageView fx:id="psbuilding2221" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                              <image>
+                                 <Image url="@image/psschool.jpg" />
+                              </image>
+                           </ImageView>
+                           <Pane layoutX="15.0" layoutY="102.0" prefHeight="364.0" prefWidth="358.0" style="-fx-background-color: #dd1822; -fx-background-radius: 20;">
+                              <children>
+                                 <Pane layoutY="73.0" prefHeight="237.0" prefWidth="358.0" style="-fx-background-color: white;">
+                                    <children>
+                                       <Label fx:id="bankRe" layoutX="14.0" layoutY="15.0" prefHeight="26.0" prefWidth="131.0" text="Bank:" textFill="#696969">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="accRe" layoutX="14.0" layoutY="107.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="amountRe" layoutX="14.0" layoutY="189.0" prefHeight="26.0" prefWidth="131.0" text="Total Amount:" textFill="#696969">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="filler1" layoutX="3.0" layoutY="41.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                          <font>
+                                             <Font size="15.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="filler2" layoutX="3.0" layoutY="161.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                          <font>
+                                             <Font size="15.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="bankName" layoutX="119.0" layoutY="13.0" prefHeight="26.0" prefWidth="213.0" text="(BankName)">
+                                          <font>
+                                             <Font size="15.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="accountsName" layoutX="119.0" layoutY="67.0" prefHeight="26.0" prefWidth="131.0" text="(Account Name)">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="bankRe111" layoutX="119.0" layoutY="91.0" prefHeight="26.0" prefWidth="131.0" text="UM Wallet">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="contactsNo" layoutX="119.0" layoutY="115.0" prefHeight="26.0" prefWidth="131.0" text="(Contact Number)">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="emailsAcc" layoutX="119.0" layoutY="138.0" prefHeight="26.0" prefWidth="228.0" text="(Email)">
+                                          <font>
+                                             <Font size="13.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="amountReceipt" layoutX="119.0" layoutY="190.0" prefHeight="26.0" prefWidth="213.0" text="(Total Amount)">
+                                          <font>
+                                             <Font size="15.0" />
+                                          </font>
+                                       </Label>
+                                    </children>
+                                 </Pane>
+                                 <Label fx:id="refRe" layoutX="19.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Reference Number:" textFill="WHITE" />
+                                 <Label fx:id="refNoRe" layoutX="19.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(REFERENCE NUMBER)" textFill="WHITE">
+                                    <font>
+                                       <Font size="15.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="transRe" layoutX="190.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Transaction Date:" textFill="WHITE" />
+                                 <Label fx:id="transDateRe" layoutX="188.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(TRANSACTION DATE)" textFill="WHITE">
+                                    <font>
+                                       <Font size="15.0" />
+                                    </font>
+                                 </Label>
+                              <Label fx:id="recipient1342" layoutX="70.0" layoutY="323.0" prefHeight="26.0" prefWidth="219.0" text="Thank you for using UM Wallet!" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                              </children>
+                           </Pane>
+                           <ImageView fx:id="check1" fitHeight="41.0" fitWidth="41.0" layoutX="173.0" layoutY="18.0">
+                              <image>
+                                 <Image url="@image/accept.png" />
+                              </image>
+                           </ImageView>
+                           <Label fx:id="logoLabel41" layoutX="108.0" layoutY="63.0" prefHeight="30.0" prefWidth="172.0" text="Top-Up Successful!">
+                              <font>
+                                 <Font size="20.0" />
+                              </font>
+                           </Label>
+                        <Button fx:id="dlReceipt3" layoutX="245.0" layoutY="478.0" mnemonicParsing="false" onAction="#downloadReceipt" prefHeight="31.0" prefWidth="125.0" style="-fx-background-color: white; -fx-background-radius: 10;" text="Download Receipt" />
+                        </children></Pane>
+                  </children></StackPane>
+
+               <StackPane fx:id="dashboardPane" layoutX="-7.0" prefHeight="678.0" prefWidth="404.0" style="-fx-background-color: #cdcdcd;" visible="false">
+                  <children>
+                     <ScrollPane prefHeight="742.0" prefWidth="404.0" style="-fx-hbar-policy: never; -fx-vbar-policy: never; -fx-background-color: black;">
+                        <content>
+                           <AnchorPane prefHeight="680.0" prefWidth="495.0" style="-fx-background-color: white;">
+                              <children>
+                              <ImageView fx:id="psbuilding222111211" fitHeight="678.0" fitWidth="765.0" layoutX="4.0" opacity="0.5" preserveRatio="true" visible="true">
+                                 <image>
+                                    <Image url="@image/psschool.jpg" />
+                                 </image>
+                              </ImageView>
+                                 <AnchorPane layoutX="32.0" layoutY="100.0" prefHeight="123.0" prefWidth="331.0" style="-fx-background-color: #dd1822; -fx-background-radius: 20;">
+                                    <children>
+                                       <Label fx:id="logoLabel1" layoutX="14.0" layoutY="14.0" prefHeight="30.0" prefWidth="192.0" style="-fx-font-size: 20px;" text="Current Balance" textFill="WHITE">
+                                          <font>
+                                             <Font size="20.0" />
+                                          </font>
+                                       </Label>
+                                       <Label fx:id="currentBalance" layoutX="14.0" layoutY="44.0" prefHeight="46.0" prefWidth="305.0" style="-fx-font-size: 30px;" text="0.0" textFill="WHITE">
+                                          <font>
+                                             <Font size="30.0" />
+                                          </font>
+                                       </Label>
+
+
+                                       <Pane layoutX="266.0" layoutY="14.0" onMouseClicked="#handleTopUp1" prefHeight="48.0" prefWidth="50.0" style="-fx-background-color: white; -fx-min-width: 40px; -fx-min-height: 40px; -fx-background-radius: 50;">
+                                       <children>
+                                             <Button fx:id="goCashIn" alignment="CENTER" contentDisplay="CENTER" layoutX="-11.0" layoutY="-16.0" mnemonicParsing="false" onAction="#handleTopUp" prefHeight="52.0" prefWidth="60.0" style="-fx-background-color: transparent; -fx-font-weight: BOLD; -fx-background-radius: 50%; -fx-alignment: center; -fx-font-size: 35;" text="+" textAlignment="CENTER">
+                                                <font>
+                                                   <Font size="13.0" />
+                                                </font>
+                                             </Button>
+                                       </children>
+                                    </Pane>
+                                    </children>
+                                 </AnchorPane>
+                                 <Label fx:id="logoLabel2" layoutX="37.0" layoutY="28.0" prefHeight="20.0" prefWidth="85.0" style="-fx-font-size: 17px;" text="Hello,">
+                                    <font>
+                                       <Font name="Roboto" size="17.0" />
+                                    </font>
+                                 </Label>
+                                 <Label fx:id="studentName" layoutX="37.0" layoutY="55.0" prefHeight="30.0" prefWidth="342.0" style="-fx-font-size: 21px; -fx-font-weight: BOLD;" text="(Name of User)">
+                                    <font>
+                                       <Font size="21.0" />
+                                    </font>
+                                 </Label>
+                              <Pagination fx:id="adPagination" layoutX="40.0" layoutY="247.0" prefHeight="307.0" prefWidth="318.0" />
+                              <AnchorPane layoutX="199.0" layoutY="564.0" prefHeight="151.0" prefWidth="200.0" style="-fx-background-color: transparent;" />
+                              </children>
+                           </AnchorPane>
+                        </content>
+                     </ScrollPane>
+                  </children>
+               </StackPane>
+
+            <!-- StackPane for QR Code -->
+            <StackPane fx:id="qrStackPane" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: white;" visible="false">
+               <children>
+                  <Pane fx:id="qr1" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding22112" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Button layoutX="46.0" layoutY="221.0" mnemonicParsing="false" onAction="#showPayQR1" prefHeight="48.0" prefWidth="295.0" style="-fx-background-color: dd1822; -fx-background-radius: 50;" text="PAY via QR CODE" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                        <Button layoutX="46.0" layoutY="288.0" mnemonicParsing="false" onAction="#showReceiveQR1" prefHeight="48.0" prefWidth="295.0" style="-fx-background-color: dd1822; -fx-background-radius: 50;" text="RECEIVE via QR CODE" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="payQR1" prefHeight="200.0" prefWidth="200.0" visible="true">
+                     <children>
+                        <Label layoutX="112.0" layoutY="16.0" prefHeight="43.0" prefWidth="164.0" text="Scan QR Code">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <ImageView fx:id="checkqr1" fitHeight="277.0" fitWidth="295.0" layoutX="54.0" layoutY="109.0" preserveRatio="true">
+                           <image>
+                              <Image url="@image/scanqr.png" />
+                           </image>
+                        </ImageView>
+                        <PerspectiveCamera layoutX="192.0" layoutY="247.0" />
+                        <Button fx:id="qrSend" layoutX="84.0" layoutY="414.0" mnemonicParsing="false" onAction="#qrToPay2" prefHeight="45.0" prefWidth="219.0" style="-fx-background-color: dd1822; -fx-background-radius: 50;" text="SCAN" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                        <ImageView fx:id="back6" fitHeight="43.0" fitWidth="41.0" layoutX="21.0" layoutY="17.0" onMouseClicked="#backtoQr1" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/backk.png" />
+                           </image>
+                        </ImageView>
+                     </children></Pane>
+                  <Pane fx:id="receiveQR1" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding221112" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="29.0" layoutY="85.0" prefHeight="331.0" prefWidth="331.0" style="-fx-background-color: white;" />
+                        <ImageView fx:id="qrcodezsx" fitHeight="353.0" fitWidth="331.0" layoutX="29.0" layoutY="85.0" preserveRatio="true">
+                           <image>
+                              <Image url="@image/qrcodesz.png" />
+                           </image>
+                        </ImageView>
+                        <Button layoutX="46.0" layoutY="432.0" mnemonicParsing="false" onAction="#showQR1" prefHeight="48.0" prefWidth="295.0" style="-fx-background-color: dd1822; -fx-background-radius: 50;" text="BACK" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                     </children></Pane>
+               </children>
+            </StackPane>
+
+            <!-- StackPane for Inbox -->
+            <StackPane fx:id="inboxStackPane" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: white;" visible="false">
+               <children>
+                  <ImageView fx:id="psbuilding22113" fitHeight="575.0" fitWidth="491.0" opacity="0.82" preserveRatio="true" visible="true">
+                     <image>
+                        <Image url="@image/psschool.jpg" />
+                     </image>
+                  </ImageView>
+                  <Pane fx:id="inbox1" prefHeight="200.0" prefWidth="200.0">
+                     <children>
+                        <Label layoutX="66.0" layoutY="47.0" prefHeight="30.0" prefWidth="274.0" text="Your inbox is currently empty.">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </StackPane>
+
+            <!-- StackPane for Pay -->
+            <StackPane fx:id="payStackPane" layoutX="-11.0" prefHeight="555.0" prefWidth="410.0" style="-fx-background-color: #cdcdcd;" visible="false">
+               <children>
+                  <Pane fx:id="pay1" prefHeight="555.0" prefWidth="447.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding2221112" fitHeight="575.0" fitWidth="491.0" layoutX="8.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+
+                        <Button fx:id="nextBtnPay" layoutX="272.0" layoutY="346.0" mnemonicParsing="false" onAction="#showPay2" prefHeight="45.0" prefWidth="109.0" style="-fx-background-color: dd1822; -fx-background-radius: 10;" text="Proceed" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                        <Label layoutX="98.0" layoutY="35.0" text="MAKE A PAYMENT">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <Pane layoutX="22.0" layoutY="80.0" prefHeight="252.0" prefWidth="366.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <TextField fx:id="recipientName" layoutX="24.0" layoutY="67.0" prefHeight="41.0" prefWidth="318.0" style="-fx-background-radius: 10;">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </TextField>
+                              <TextField fx:id="recipientNumber" layoutX="24.0" layoutY="174.0" prefHeight="41.0" prefWidth="318.0" style="-fx-background-radius: 10;">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </TextField>
+                              <Label layoutX="24.0" layoutY="133.0" text="Recipient Number:">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font>
+                              </Label>
+                              <Label layoutX="24.0" layoutY="24.0" text="Recipient Name:">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="pay2" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="true">
+                     <children>
+                        <ImageView fx:id="psbuilding2" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="27.0" layoutY="65.0" prefHeight="372.0" prefWidth="352.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <ComboBox fx:id="servicesBox" layoutX="28.0" layoutY="303.0" prefHeight="41.0" prefWidth="295.0" promptText="Select..." style="-fx-background-color: white; -fx-border-color: black; -fx-font-size: 18px;">
+                                 <items>
+                                    <FXCollections fx:factory="observableArrayList">
+                                       <String fx:value="Tuition" />
+                                       <String fx:value="Canteen" />
+                                       <String fx:value="Peer-to-Peer" />
+                                       <String fx:value="Library Fees" />
+                                       <String fx:value="Printing Services" />
+                                       <String fx:value="Event Tickets" />
+                                       <String fx:value="PE Uniform" />
+                                       <String fx:value="Intrams Shirt" />
+                                       <String fx:value="Donations" />
+                                       <String fx:value="Organization Payments" />
+                                    </FXCollections>
+                                 </items>
+                              </ComboBox>
+                           </children></Pane>
+                        <Label fx:id="recipient" alignment="CENTER" layoutX="35.0" layoutY="177.0" prefHeight="31.0" prefWidth="342.0" text="(Recipient Name)" textAlignment="CENTER">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="payAmount" alignment="CENTER" layoutX="51.0" layoutY="226.0" prefHeight="48.0" prefWidth="295.0" style="-fx-background-color: transparent; -fx-border-color: transparent transparent #000000 transparent;" styleClass="under-line-textfield">
+                           <font>
+                              <Font size="24.0" />
+                           </font></TextField>
+                        <Label layoutX="144.0" layoutY="274.0" prefHeight="45.0" prefWidth="139.0" text="Enter Amount">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Button fx:id="nextBtnConfirmation" layoutX="260.0" layoutY="446.0" mnemonicParsing="false" onAction="#showPay3" prefHeight="45.0" prefWidth="119.0" style="-fx-background-color: dd1822; -fx-background-radius: 10;" text="Proceed" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                        <Label layoutX="56.0" layoutY="333.0" prefHeight="26.0" prefWidth="219.0" text="Services:">
+                           <font>
+                              <Font name="System Bold" size="19.0" />
+                           </font>
+                        </Label>
+                        <ImageView fx:id="user" fitHeight="129.0" fitWidth="98.0" layoutX="157.0" layoutY="75.0" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/user.png" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="back2" fitHeight="43.0" fitWidth="41.0" layoutX="20.0" layoutY="13.0" onMouseClicked="#backtoPay1" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/backk.png" />
+                           </image>
+                        </ImageView>
+                        <Label layoutX="97.0" layoutY="17.0" text="PAYMENT DETAILS">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="pay3" prefHeight="629.0" prefWidth="387.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding21" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="35.0" layoutY="58.0" prefHeight="381.0" prefWidth="342.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <Label fx:id="recipient1" layoutX="14.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Send via" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="logoLabel3" layoutX="119.0" layoutY="10.0" prefHeight="30.0" prefWidth="119.0" text="UM Wallet">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient12" layoutX="4.0" layoutY="37.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient11" layoutX="14.0" layoutY="82.0" prefHeight="26.0" prefWidth="131.0" text="From Account:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient111" layoutX="14.0" layoutY="171.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1111" layoutX="14.0" layoutY="231.0" prefHeight="26.0" prefWidth="131.0" text="Amount of:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient11111" layoutX="14.0" layoutY="284.0" prefHeight="26.0" prefWidth="131.0" text="Service:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient111111" layoutX="14.0" layoutY="336.0" prefHeight="26.0" prefWidth="131.0" text="Date:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient121" layoutX="8.0" layoutY="133.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1211" layoutX="8.0" layoutY="204.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient12111" layoutX="8.0" layoutY="258.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient121111" layoutX="8.0" layoutY="310.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsName" layoutX="120.0" layoutY="55.0" prefHeight="30.0" prefWidth="219.0" text="(Account Name)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipientName1" layoutX="120.0" layoutY="154.0" prefHeight="30.0" prefWidth="216.0" text="(Recipient Name)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="payAmount1" layoutX="120.0" layoutY="229.0" prefHeight="30.0" prefWidth="213.0" text="(Amount)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="serviceType" layoutX="120.0" layoutY="282.0" prefHeight="30.0" prefWidth="219.0" text="(Service)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="payDate" layoutX="120.0" layoutY="334.0" prefHeight="30.0" prefWidth="213.0" text="(Date)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsNum" layoutX="120.0" layoutY="80.0" prefHeight="30.0" prefWidth="219.0" text="(Account Number)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsEmail" layoutX="120.0" layoutY="107.0" prefHeight="30.0" prefWidth="219.0" text="(Account Email)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipientNumber1" layoutX="120.0" layoutY="179.0" prefHeight="30.0" prefWidth="213.0" text="(Recipient Number)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Button fx:id="payButton" layoutX="63.0" layoutY="454.0" mnemonicParsing="false" onAction="#showPay4" prefHeight="48.0" prefWidth="284.0" style="-fx-background-color: #dd1822; -fx-background-radius: 50;" text="PAY" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font>
+                        </Button>
+                         <ImageView fx:id="back1" fitHeight="43.0" fitWidth="41.0" layoutX="21.0" layoutY="7.0" onMouseClicked="#backtoPay2" preserveRatio="true" visible="true">
+                             <image>
+                                 <Image url="@image/backk.png" />
+                             </image>
+                         </ImageView>
+                        <Label fx:id="payAmount11" layoutX="70.0" layoutY="10.0" prefHeight="35.0" prefWidth="318.0" text="PAYMENT CONFIRMATION" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="pay4" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding211" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="dlReceipt" layoutX="251.0" layoutY="479.0" mnemonicParsing="false" onAction="#downloadReceipt" prefHeight="31.0" prefWidth="125.0" style="-fx-background-color: white; -fx-background-radius: 10;" text="Download Receipt" />
+                        <Pane fx:id="receiptPane" layoutX="26.0" layoutY="96.0" prefHeight="372.0" prefWidth="358.0" style="-fx-background-color: #dd1822; -fx-background-radius: 15;">
+                           <children>
+                              <Pane layoutY="66.0" prefHeight="269.0" prefWidth="358.0" style="-fx-background-color: white;">
+                                 <children>
+                                    <Label fx:id="recipient131" layoutX="14.0" layoutY="16.0" prefHeight="26.0" prefWidth="131.0" text="From Account:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient1311" layoutX="14.0" layoutY="107.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient13111" layoutX="14.0" layoutY="185.0" prefHeight="26.0" prefWidth="131.0" text="Total Amount:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient131111" layoutX="14.0" layoutY="233.0" prefHeight="26.0" prefWidth="131.0" text="Service:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient122" layoutX="3.0" layoutY="48.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient1221" layoutX="3.0" layoutY="159.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient12211" layoutX="3.0" layoutY="211.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="accountsName1" layoutX="123.0" layoutY="70.0" prefHeight="26.0" prefWidth="131.0" text="(Account Name)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="bankRe1111" layoutX="123.0" layoutY="92.0" prefHeight="26.0" prefWidth="131.0" text="UM Wallet">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="contactsNo1" layoutX="123.0" layoutY="114.0" prefHeight="26.0" prefWidth="131.0" text="(Contact Number)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="emailsAcc1" layoutX="123.0" layoutY="136.0" prefHeight="26.0" prefWidth="228.0" text="(Email)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="amountPay" layoutX="123.0" layoutY="185.0" prefHeight="26.0" prefWidth="219.0" text="(Total Amount)">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipientName2" layoutX="123.0" layoutY="5.0" prefHeight="26.0" prefWidth="131.0" text="(Recipient Name)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipientNumber2" layoutX="123.0" layoutY="28.0" prefHeight="26.0" prefWidth="131.0" text="(Recipient Number)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="serviceType1" layoutX="123.0" layoutY="233.0" prefHeight="26.0" prefWidth="228.0" text="(Service Type)">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </Pane>
+                              <Label fx:id="recipient13" layoutX="19.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Reference Number:" textFill="WHITE" />
+                              <Label fx:id="referenceNo1" layoutX="18.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(REFERENCE NUMBER)" textFill="WHITE">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient133" layoutX="190.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Transaction Date:" textFill="WHITE" />
+                              <Label fx:id="payDate1" layoutX="188.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(TRANSACTION DATE)" textFill="WHITE">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient134" layoutX="70.0" layoutY="339.0" prefHeight="26.0" prefWidth="219.0" text="Thank you for using UM Wallet!" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                           </children></Pane>
+                        <ImageView fx:id="check" fitHeight="41.0" fitWidth="41.0" layoutX="173.0" layoutY="14.0">
+                           <image>
+                              <Image url="@image/accept.png" />
+                           </image>
+                        </ImageView>
+                        <Label fx:id="logoLabel4" layoutX="104.0" layoutY="59.0" prefHeight="30.0" prefWidth="179.0" text="Payment Successful!">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                     </children>
+                  </Pane>
+               </children>
+            </StackPane>
+
+
+                <StackPane fx:id="paymentHistoryStackPane" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: white;" visible="true">
+                    <children>
+                  <ImageView fx:id="psbuilding22211121" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                     <image>
+                        <Image url="@image/psschool.jpg" />
+                     </image>
+                  </ImageView>
+                        <Pane prefHeight="200.0" prefWidth="200.0">
+                            <children>
+                                <TextArea fx:id="transactionHistoryTextArea" editable="false" layoutX="23.0" layoutY="60.0" prefHeight="401.0" prefWidth="342.0" style="-fx-scroll-bar: never;">
+                           <font>
+                              <Font name="Monospaced Regular" size="12.0" />
+                           </font></TextArea>
+                                <Label fx:id="logoLabel6" layoutX="52.0" layoutY="15.0" prefHeight="35.0" prefWidth="284.0" text="TRANSACTION HISTORY">
+                                    <font>
+                                        <Font name="System Bold" size="24.0" />
+                                    </font>
+                                </Label>
+                        <Button layoutX="72.0" layoutY="474.0" mnemonicParsing="false" onAction="#getTransactionHistory" style="-fx-background-color: dd1822; -fx-background-radius: 10;" text="Display Previous Transactions" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="16.0" />
+                           </font></Button>
+                            </children>
+                        </Pane>
+                    </children>
+                </StackPane>
+
+
+            <!-- StackPane for Send Money -->
+            <StackPane fx:id="sendMoneyStackPane" prefHeight="555.0" prefWidth="387.0" style="-fx-background-color: #ffffff;" visible="false">
+               <children>
+                  <Pane fx:id="send1" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding22111" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Pane layoutX="11.0" layoutY="85.0" prefHeight="227.0" prefWidth="366.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <TextField fx:id="receiverStudentID" layoutX="24.0" layoutY="62.0" prefHeight="41.0" prefWidth="318.0">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font></TextField>
+                              <Label fx:id="lbl44" layoutX="24.0" layoutY="21.0" prefHeight="28.0" prefWidth="194.0" text="Student ID:">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font>
+                              </Label>
+                              <TextField fx:id="sendReceiverMoney" layoutX="24.0" layoutY="154.0" prefHeight="41.0" prefWidth="318.0">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font></TextField>
+                              <Label layoutX="23.0" layoutY="116.0" prefHeight="26.0" prefWidth="86.0" text="Amount:">
+                                 <font>
+                                    <Font size="19.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Label layoutX="84.0" layoutY="30.0" prefHeight="35.0" prefWidth="219.0" text="TRANSFER MONEY" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <Label fx:id="errorLabel" layoutX="100" layoutY="200" text="" />
+                        <Button fx:id="sendMoneyBtn" layoutX="234.0" layoutY="327.0" mnemonicParsing="false" onAction="#paymentSendButtonClick" prefHeight="45.0" prefWidth="139.0" style="-fx-background-color: dd1822; -fx-background-radius: 10;" text="Proceed" textFill="WHITE">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="send2" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="false">
+                     <children>
+                        <ImageView fx:id="psbuilding221111" fitHeight="575.0" fitWidth="491.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <Button fx:id="paySend" layoutX="35.0" layoutY="462.0" mnemonicParsing="false" onAction="#paymentConfirmButtonClick" prefHeight="45.0" prefWidth="318.0" style="-fx-background-color: dd1822; -fx-background-radius: 50;" text="CONFIRM" textFill="WHITE" wrapText="true">
+                           <font>
+                              <Font name="System Bold" size="21.0" />
+                           </font></Button>
+                        <Pane layoutX="23.0" layoutY="58.0" prefHeight="391.0" prefWidth="342.0" style="-fx-background-color: white; -fx-background-radius: 15;">
+                           <children>
+                              <Label fx:id="recipien" layoutX="14.0" layoutY="16.0" prefHeight="26.0" prefWidth="131.0" text="Send via" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="logoLabel31" layoutX="113.0" layoutY="14.0" prefHeight="30.0" prefWidth="219.0" text="UM Wallet">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1213" layoutX="2.0" layoutY="45.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1114" layoutX="14.0" layoutY="97.0" prefHeight="26.0" prefWidth="131.0" text="From Account:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient11115" layoutX="14.0" layoutY="206.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient111116" layoutX="14.0" layoutY="291.0" prefHeight="26.0" prefWidth="131.0" text="Amount of:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1111117" layoutX="14.0" layoutY="350.0" prefHeight="26.0" prefWidth="131.0" text="Date:" textFill="#696969">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient12118" layoutX="2.0" layoutY="149.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient121151" layoutX="2.0" layoutY="257.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - " textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient1211411" layoutX="2.0" layoutY="322.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -" textFill="DIMGRAY">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsName1" layoutX="113.0" layoutY="69.0" prefHeight="30.0" prefWidth="228.0" text="(Account Name)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="receiversAmount" layoutX="113.0" layoutY="289.0" prefHeight="30.0" prefWidth="219.0" text="(Amount)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="payDate2" layoutX="113.0" layoutY="348.0" prefHeight="30.0" prefWidth="219.0" text="(Date)">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsNum1" layoutX="113.0" layoutY="95.0" prefHeight="30.0" prefWidth="219.0" text="(Account Number)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="accsEmail1" layoutX="113.0" layoutY="123.0" prefHeight="30.0" prefWidth="228.0" text="(Account Email)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="receiversName" layoutX="113.0" layoutY="173.0" prefHeight="30.0" prefWidth="219.0" text="(Recipient Name)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="receiversNum" layoutX="113.0" layoutY="203.0" prefHeight="30.0" prefWidth="219.0" text="(Recipient Number)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="receiversEmail" layoutX="113.0" layoutY="231.0" prefHeight="30.0" prefWidth="219.0" text="(Recipient Email)">
+                                 <font>
+                                    <Font size="13.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Label fx:id="logoLabel8" layoutX="55.0" layoutY="15.0" prefHeight="35.0" prefWidth="318.0" text="PAYMENT CONFIRMATION">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <ImageView fx:id="back5" fitHeight="43.0" fitWidth="41.0" layoutX="8.0" layoutY="12.0" onMouseClicked="#backtosend1" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/backk.png" />
+                           </image>
+                        </ImageView>
+                     </children>
+                  </Pane>
+                  <Pane fx:id="send3" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: white;" visible="true">
+                     <children>
+                        <ImageView fx:id="psbuilding22211" fitHeight="561.0" fitWidth="518.0" opacity="0.5" preserveRatio="true" visible="true">
+                           <image>
+                              <Image url="@image/psschool.jpg" />
+                           </image>
+                        </ImageView>
+                        <ImageView fx:id="check2" fitHeight="41.0" fitWidth="41.0" layoutX="173.0" layoutY="13.0">
+                           <image>
+                              <Image url="@image/accept.png" />
+                           </image>
+                        </ImageView>
+                        <Label fx:id="logoLabel42" layoutX="104.0" layoutY="60.0" prefHeight="30.0" prefWidth="179.0" text="Payment Successful!">
+                           <font>
+                              <Font size="20.0" />
+                           </font>
+                        </Label>
+                        <Pane fx:id="receiptPane1" layoutX="15.0" layoutY="96.0" prefHeight="372.0" prefWidth="358.0" style="-fx-background-color: #dd1822; -fx-background-radius: 20;">
+                           <children>
+                              <Pane layoutY="73.0" prefHeight="252.0" prefWidth="358.0" style="-fx-background-color: white;">
+                                 <children>
+                                    <Label fx:id="recipient13311" layoutX="11.0" layoutY="31.0" prefHeight="26.0" prefWidth="131.0" text="From Account:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient133111" layoutX="11.0" layoutY="115.0" prefHeight="26.0" prefWidth="131.0" text="To Account:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient1311131" layoutX="11.0" layoutY="200.0" prefHeight="26.0" prefWidth="131.0" text="Total Amount:" textFill="#696969">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient12213" layoutX="3.0" layoutY="77.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="recipient122113" layoutX="3.0" layoutY="167.0" prefHeight="26.0" prefWidth="352.0" text="- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="toAccount" layoutX="117.0" layoutY="100.0" prefHeight="26.0" prefWidth="234.0" text="(Account Name)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="toNumber" layoutX="117.0" layoutY="122.0" prefHeight="26.0" prefWidth="219.0" text="(Contact Number)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="toEmail" layoutX="117.0" layoutY="144.0" prefHeight="26.0" prefWidth="234.0" text="(Email)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="sendAmount" layoutX="117.0" layoutY="200.0" prefHeight="26.0" prefWidth="241.0" text="(Total Amount)">
+                                       <font>
+                                          <Font size="15.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="myAccount" layoutX="117.0" layoutY="9.0" prefHeight="26.0" prefWidth="219.0" text="(Account Name)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="myNumber" layoutX="117.0" layoutY="31.0" prefHeight="26.0" prefWidth="186.0" text="(Contact Number)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                    <Label fx:id="myEmail" layoutX="117.0" layoutY="53.0" prefHeight="26.0" prefWidth="234.0" text="(Email)">
+                                       <font>
+                                          <Font size="13.0" />
+                                       </font>
+                                    </Label>
+                                 </children>
+                              </Pane>
+                              <Label fx:id="recipient1333331" layoutX="19.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Reference Number:" textFill="WHITE" />
+                              <Label fx:id="referenceNo11" layoutX="18.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(REFERENCE NUMBER)" textFill="WHITE">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient13331" layoutX="190.0" layoutY="11.0" prefHeight="26.0" prefWidth="131.0" text="Transaction Date:" textFill="WHITE" />
+                              <Label fx:id="payDate11" layoutX="188.0" layoutY="30.0" prefHeight="30.0" prefWidth="172.0" text="(TRANSACTION DATE)" textFill="WHITE">
+                                 <font>
+                                    <Font size="15.0" />
+                                 </font>
+                              </Label>
+                              <Label fx:id="recipient13421" layoutX="70.0" layoutY="332.0" prefHeight="26.0" prefWidth="219.0" text="Thank you for using UM Wallet!" textFill="WHITE">
+                                 <font>
+                                    <Font name="System Bold" size="14.0" />
+                                 </font>
+                              </Label>
+                           </children>
+                        </Pane>
+                        <Button fx:id="dlReceipt31" layoutX="240.0" layoutY="478.0" mnemonicParsing="false" onAction="#downloadReceipt" prefHeight="31.0" prefWidth="125.0" style="-fx-background-color: white; -fx-background-radius: 10;" text="Download Receipt" />
+                     </children>
+                  </Pane>
+               </children>
+            </StackPane>
+      
+               <AnchorPane fx:id="confirmationPane" layoutX="45.0" layoutY="2.0" prefHeight="127.0" prefWidth="300" style="-fx-border-color: black; -fx-background-color: white;" visible="false">
+                  <Text fx:id="confirmationText" layoutX="30.0" layoutY="39.0" text="Are you sure you want to log out?" wrappingWidth="241.0">
+                  <font>
+                     <Font size="16.0" />
+                  </font></Text>
+                  <Button layoutX="42.0" layoutY="69.0" onAction="#handleLogOut" prefHeight="26.0" prefWidth="86.0" style="-fx-background-color: dd1822; -fx-background-radius: 10;" text="Yes" textFill="WHITE">
+                  <font>
+                     <Font name="System Bold" size="16.0" />
+                  </font></Button>
+                  <Button layoutX="170.0" layoutY="68.0" onAction="#handleCancelLogOut" prefHeight="38.0" prefWidth="86.0" style="-fx-background-color: dd1822; -fx-background-radius: 10;" styleClass="no-logout" text="No" textFill="WHITE">
+                  <font>
+                     <Font name="System Bold" size="16.0" />
+                  </font></Button>
+               </AnchorPane>
+         </children>
+      </AnchorPane>
+
+      <!-- Top Navigation Panel -->
+<AnchorPane fx:id="topMenu" prefHeight="68.0" prefWidth="387.0" style="-fx-background-color: #dd1822;">
+   <children>
+      <!-- LogOut Image -->
+      <ImageView fx:id="logOutImg" fitHeight="45.0" fitWidth="41.0" layoutX="332.0" layoutY="14.0" onMouseClicked="#handleConfirmLogOut" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/icons8-logout-32.png" />
+         </image>
+      </ImageView>
+
+      <ImageView fx:id="umlogoss" fitHeight="52.0" fitWidth="50.0" layoutX="10.0" layoutY="9.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/um_logos.png" />
+         </image>
+      </ImageView>
+      <!-- Inbox Image -->
+      <ImageView fx:id="inboxImg" fitHeight="42.0" fitWidth="41.0" layoutX="271.0" layoutY="14.0" onMouseClicked="#handleInbox" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/icons8-inbox-96%20(1)_1.png" />
+         </image>
+      </ImageView>
+            <Label fx:id="studentName1" layoutX="68.0" layoutY="11.0" prefHeight="46.0" prefWidth="172.0" style="-fx-font-weight: BOLD;" text="UM Wallet" textFill="WHITE" wrapText="true">
+               <font>
+                  <Font name="Calibri Bold" size="30.0" />
+               </font>
+            </Label>
+   </children>
+</AnchorPane>
+
+                                                                                                                                                                                                                                          
+                                                                                                                                                                                                                                                                <!-- Bottom Action Panel -->
+<AnchorPane fx:id="botMenu" layoutY="588.0" prefHeight="151.0" prefWidth="387.0" style="-fx-background-color: #dd1822; -fx-background-radius: 35;">
+   <children>
+      <ImageView fx:id="homeb" fitHeight="35.0" fitWidth="35.0" layoutX="45.0" layoutY="30.0" onMouseClicked="#handleDashboard" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/realhome.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="transfers" fitHeight="32.0" fitWidth="32.0" layoutX="254.0" layoutY="32.0" onMouseClicked="#handleSendMoney" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/data-transfer.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="filestrans" fitHeight="35.0" fitWidth="32.0" layoutX="314.0" layoutY="32.0" onMouseClicked="#handlePaymentHistory" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/history.png" />
+         </image>
+      </ImageView>
+            <Circle fill="#df1428" layoutX="195.0" layoutY="47.0" onMouseClicked="#handleQRCode" radius="33.0" stroke="#ac0712" strokeType="INSIDE" />
+      <ImageView fx:id="paymentssxasa" fitHeight="35.0" fitWidth="41.0" layoutX="102.0" layoutY="30.0" onMouseClicked="#handlePay" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@image/incomes.png" />
+         </image>
+      </ImageView>
+            <ImageView fx:id="checkqr11" fitHeight="47.0" fitWidth="50.0" layoutX="170.0" layoutY="24.0" onMouseClicked="#handleQRCode" preserveRatio="false">
+               <image>
+                  <Image url="@image/scan.png" />
+               </image>
+            </ImageView>
+   </children>
+</AnchorPane>
+      
+   </children>
+</AnchorPane>

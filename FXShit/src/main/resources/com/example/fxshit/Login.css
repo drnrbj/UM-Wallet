@@ -1,0 +1,53 @@
+#loginbtn{
+    -fx-background-color: red;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: rgba(255, 255, 255, 0);
+    -fx-font-family: Corbel;
+}
+#background{
+    -fx-background-color: #2eb6b1;
+}
+#panel{
+    -fx-background-color: white;
+}
+
+#separator{
+    -fx-fill-width: black;
+}
+#userInputC{
+    -fx-border-color: rgba(0, 0, 0, 0);
+}
+#TitleUM{
+    -fx-text-fill: #800b0b;
+}
+#TitleWallet{
+    -fx-text-fill: #800b0b;
+
+}
+
+#studIdField, #passIdField {
+    -fx-padding: 10px 13px; /* Adjust the padding value */
+}
+
+/* For the Sign Up button */
+.signup-button {
+    -fx-font-size: 20px; /* Set the initial font size */
+    -fx-background-color: #dd1822; /* Set background color */
+    -fx-text-fill: white; /* Set text color */
+    -fx-background-radius: 10px; /* Rounded corners */
+    -fx-padding: 10px 20px; /* Padding around the text */
+    -fx-font-weight: BOLD;
+}
+
+/* Prevent text size change when hovering */
+.signup-button:hover {
+    -fx-font-size: 20px; /* Keep font size the same on hover */
+    -fx-background-color: #dd1822; /* Slightly darker background color */
+}
+
+#emailField, #mobileNumberField, #passwordField, #confirmPasswordField, #studentIdField, #fullNameField {
+    -fx-padding: 10px 13px; /* Adjust the padding inside the fields */
+    -fx-background-radius: 40px;
+    -fx-border-radius: 40px;
+}
+
